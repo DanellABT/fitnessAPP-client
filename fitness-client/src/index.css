@@ -1,0 +1,76 @@
+:root {
+  --warm-bg: #FCF9F2;          /* Soft cream background */
+  --warm-nav: #4A3A32;         /* Rich espresso brown for navbar */
+  --warm-primary: #D47B5A;     /* Terracotta/Rust orange for buttons */
+  --warm-primary-hover: #b86243;
+  --warm-text: #4A3A32;        /* Dark brown text instead of harsh black */
+  --warm-card: #FFFFFF;
+}
+
+body {
+  background-color: var(--warm-bg) !important;
+  color: var(--warm-text) !important;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h1, h2, h3, h4, h5 {
+  color: var(--warm-text) !important;
+  font-weight: 700 !important;
+}
+
+.bg-warm-nav {
+  background-color: var(--warm-nav) !important;
+  box-shadow: 0 4px 12px rgba(74, 58, 50, 0.15);
+}
+
+.navbar-brand {
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: var(--warm-bg) !important;
+}
+
+.btn-primary, .btn-success {
+  background-color: var(--warm-primary) !important;
+  border-color: var(--warm-primary) !important;
+  color: white !important;
+  font-weight: 600 !important;
+  border-radius: 8px !important;
+  transition: all 0.3s ease !important;
+}
+
+.btn-primary:hover, .btn-success:hover {
+  background-color: var(--warm-primary-hover) !important;
+  border-color: var(--warm-primary-hover) !important;
+  transform: translateY(-2px);
+}
+
+.btn-danger {
+  background-color: #8C4A32 !important;
+  border-color: #8C4A32 !important;
+  border-radius: 8px !important;
+}
+
+.btn-secondary {
+  background-color: #A3968F !important;
+  border-color: #A3968F !important;
+  border-radius: 8px !important;
+}
+
+.card {
+  background-color: var(--warm-card) !important;
+  border: none !important;
+  border-radius: 16px !important;
+  box-shadow: 0 10px 30px rgba(74, 58, 50, 0.08) !important;
+}
+
+.form-control {
+  background-color: #F8F5F0 !important;
+  border: 1px solid #E6DCD3 !important;
+  border-radius: 8px !important;
+  padding: 12px !important;
+}
+
+.form-control:focus {
+  border-color: var(--warm-primary) !important;
+  box-shadow: 0 0 0 0.2rem rgba(212, 123, 90, 0.25) !important;
+}
